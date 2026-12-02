@@ -1,0 +1,16 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+*.db
+*.sqlite*
+.env
+cache
+data
+backups
+bank_debug
+*debug*
+.tmp_*
+deploy/certs/*.pem
+GBP-Monitor-V3.0.zip
