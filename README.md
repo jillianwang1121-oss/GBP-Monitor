@@ -2,6 +2,10 @@
 
 [English](#english) · [中文](#中文)
 
+![GBP Monitor desktop overview](assets/screenshots/desktop-market-overview.png)
+
+> 截图使用空白本地数据卷和禁用采集的公开候选版生成，不包含真实报价、私人历史记录或数据源授权暗示。
+
 ## 中文
 
 GBP Monitor 是一个在本地 Docker 环境运行的英镑/人民币汇率监测与决策支持原型。它将网页界面与定时采集拆分为两个服务，提供多来源比较、历史趋势、数据质量、成本估算和目标汇率提醒等七个工作台。
@@ -92,5 +96,7 @@ Set a strong password first. Leave `GBP_MONITOR_ALLOWED_SOURCES` empty unless yo
 ### Scope and disclaimer
 
 No public deployment, live user metrics, revenue, or bank endorsement is claimed. The repository contains no real database or captured bank pages. Users are responsible for source terms, robots rules, access frequency, applicable law, and data redistribution rights. This project is not financial advice.
+
+![GBP Monitor mobile English view](assets/screenshots/mobile-english.png)
 
 See `docs/ARCHITECTURE.md`, `docs/VERIFICATION.md`, `SECURITY.md`, and `THIRD_PARTY_NOTICES.md` for details.

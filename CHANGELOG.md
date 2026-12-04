@@ -1,6 +1,12 @@
 
 # Changelog
 
+## V3.0.0 Public-release preparation — 2026-12-03
+
+- Replaced the legacy third-party navigation component with native Streamlit controls.
+- Removed the dependency whose package metadata did not declare a licence.
+- Retained fail-closed data-source configuration and the no-public-deployment disclaimer.
+
 ## V3.0.0 GitHub release candidate — 2026-12-02
 
 - Prepared an independent, local-Docker-only release candidate.

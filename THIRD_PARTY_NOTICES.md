@@ -12,9 +12,8 @@ The application declares the following direct Python dependencies. License ident
 | Plotly | 7.2.0 | MIT |
 | Requests | 2.34.2 | Apache-2.0 |
 | Streamlit | 1.67.0 | Apache-2.0 |
-| streamlit-option-menu | 0.4.0 | Metadata did not declare a license; manual upstream review required before public release |
 | tzdata | 2026.6 | Apache-2.0 |
 
-These packages are installed at build time and are not vendored in this repository. Transitive dependencies have not been exhaustively enumerated here. Before a public or redistributed binary release, generate a full software-bill-of-materials/license report and resolve the `streamlit-option-menu` license entry.
+These packages are installed at build time and are not vendored in this repository. Transitive dependencies have not been exhaustively enumerated here. Before a redistributed binary release, generate a full software-bill-of-materials and license report.
 
 Bank names and marks belong to their respective owners. This project is independent and is not endorsed by those institutions.

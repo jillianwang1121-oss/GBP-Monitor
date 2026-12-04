@@ -495,7 +495,7 @@ def render_footer():
     st.markdown(
         """
 <div class="gbp-footer">
-    GBP Monitor · 汇英通 V2.6
+    GBP Monitor · 汇英通 V3.0
     <br>
     FX Intelligence & Cost Decisions
     <br><br>

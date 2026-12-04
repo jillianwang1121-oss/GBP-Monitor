@@ -1,8 +1,6 @@
 
 import streamlit as st
 
-from streamlit_option_menu import option_menu
-
 from ui_theme import render_brand
 
 from comparison_service import (
@@ -79,37 +77,12 @@ def render_sidebar():
 
         st.caption("WORKSPACE")
 
-        selected_page = option_menu(
-            menu_title=None,
-            options=PAGES,
-            icons=PAGE_ICONS,
-            default_index=0,
-            orientation="vertical",
+        selected_page = st.radio(
+            "功能导航",
+            PAGES,
+            index=0,
             key="main_navigation",
-            styles={
-                "container": {
-                    "padding": "0!important",
-                    "background-color": "#FFFFFF"
-                },
-                "icon": {
-                    "font-size": "15px"
-                },
-                "nav-link": {
-                    "font-size": "14px",
-                    "font-weight": "500",
-                    "text-align": "left",
-                    "margin": "3px 0",
-                    "padding": "12px 14px",
-                    "border-radius": "9px",
-                    "color": "#475569",
-                    "--hover-color": "#F1F5F9"
-                },
-                "nav-link-selected": {
-                    "background-color": "#E7F2EE",
-                    "color": "#087F5B",
-                    "font-weight": "600"
-                }
-            }
+            label_visibility="collapsed"
         )
 
         st.divider()
@@ -194,7 +167,7 @@ def render_sidebar():
         st.divider()
 
         st.caption(
-            "GBP Monitor · V2.5"
+            "GBP Monitor · V3.0"
         )
 
         st.caption(
