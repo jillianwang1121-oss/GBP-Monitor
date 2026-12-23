@@ -2,6 +2,8 @@
 
 [English](#english) · [中文](#中文)
 
+**[在线交互演示 / Live interactive demo](https://gbp-monitor-demo.streamlit.app/)** · 无需登录 / No login required · 模拟数据 / Synthetic data
+
 ![GBP Monitor desktop overview](assets/screenshots/desktop-market-overview.png)
 
 > 截图使用空白本地数据卷和禁用采集的公开候选版生成，不包含真实报价、私人历史记录或数据源授权暗示。
@@ -12,7 +14,7 @@ GBP Monitor 是一个在本地 Docker 环境运行的英镑/人民币汇率监�
 
 ### 项目事实
 
-- V3.0 本地 Docker 产品；没有公网部署。
+- V3.0 支持本地 Docker 运行。独立的模拟数据演示版已部署至 Streamlit Community Cloud，支持公网访问；真实数据采集服务仍在本地运行。
 - 用户曾确认完成 15 项本地验收；原始验收清单未包含在源码中，本仓库不把该结论表述为独立复测结果。
 - 本项目在需求拆解、代码生成、调试和文档整理中使用了 AI 辅助。
 - 本项目没有集成 LLM、RAG、向量数据库或自主 Agent；定时采集器是传统自动化任务，不是 LLM Agent。
@@ -76,7 +78,7 @@ GBP Monitor is a local-Docker GBP/CNY exchange-rate monitoring and decision-supp
 
 ### Verified project claims
 
-- V3.0 is a local Docker product and has not been publicly deployed.
+- V3.0 supports local Docker operation. A separate synthetic-data portfolio demo is publicly hosted on Streamlit Community Cloud; live data collection remains local.
 - The user previously confirmed 15 local acceptance checks. The itemised acceptance record was not present in the source, so this repository does not present that statement as an independently reproduced test result.
 - AI tools assisted requirements breakdown, code generation, debugging, and documentation.
 - No LLM, RAG, vector database, or autonomous agent is integrated. The scheduler is conventional automation, not an LLM agent.
@@ -95,7 +97,7 @@ Set a strong password first. Leave `GBP_MONITOR_ALLOWED_SOURCES` empty unless yo
 
 ### Scope and disclaimer
 
-No public deployment, live user metrics, revenue, or bank endorsement is claimed. The repository contains no real database or captured bank pages. Users are responsible for source terms, robots rules, access frequency, applicable law, and data redistribution rights. This project is not financial advice.
+The public portfolio demo uses synthetic data exclusively. No live-user metrics, revenue, or bank endorsement is claimed. The repository contains no real database or captured bank pages. Users are responsible for source terms, robots rules, access frequency, applicable law, and data redistribution rights. This project is not financial advice.
 
 ![GBP Monitor mobile English view](assets/screenshots/mobile-english.png)
 
